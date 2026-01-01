@@ -1,0 +1,18 @@
+# Subtitles for [Toonworld4all] Re Zero - Starting Life in Another World S03E09 1080p HEVC 10bit WEB-DL Multi Audio ESub
+
+Language: eng
+Title: English [Forced]
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/b87f311489e858c9_eng_0.ass
+Filename: b87f311489e858c9_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English [Full]
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/3359ce58af2c7b1a_eng_1.ass
+Filename: 3359ce58af2c7b1a_eng_1.ass
+
+--------------------------------------------------------------------------------
+
